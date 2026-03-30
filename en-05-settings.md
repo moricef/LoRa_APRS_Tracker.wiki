@@ -8,15 +8,60 @@ Access from Dashboard → **SET** button.
 
 | Option | Description |
 |--------|-------------|
-| **Display** | Screen brightness, power saving |
-| **Sound** | Master volume and sounds toggle |
+| **Callsign** | Your APRS callsign |
+| **LoRa Frequency** | Transmit/receive frequency |
+| **LoRa Speed** | LoRa data rate |
+| **Display** | Brightness, power saving |
+| **Sound** | Volume and beep types |
 | **Repeater** | APRS repeater mode |
-| **GPS** | GPS receiver settings (Strict 3D fix) |
+| **GPS** | GPS settings (strict 3D fix) |
 | **WiFi** | Network connection |
 | **Bluetooth** | BLE configuration |
-| **Web-Conf Mode** | Advanced configuration via web browser |
+| **Web-Conf Mode** | Advanced configuration via browser |
 | **Reboot** | Restart the device |
-| **About** | Firmware version and storage info |
+| **About** | Firmware version |
+
+---
+
+## Callsign
+
+Choose your full APRS callsign, with SSID if desired.
+
+Examples: `F4ABC`, `F4ABC-9`, `F4ABC-7`
+
+Common SSIDs:
+- `-9`: car
+- `-8`: motorcycle/moped
+- `-7`: pedestrian
+- `-1` to `-4`: fixed station
+
+---
+
+## LoRa Frequency
+
+Select the frequency for your region:
+
+| Region | Frequency |
+|--------|-----------|
+| EU/WORLD | 433.775 MHz |
+| POLAND | 434.855 MHz |
+| UK | 439.913 MHz |
+
+The active frequency is displayed in green.
+
+---
+
+## LoRa Speed
+
+Select the LoRa data rate. A lower rate improves range but increases transmission duration.
+
+Available rates:
+- **1200 bps** (SF9)
+- **610 bps** (SF10)
+- **300 bps** (SF12)
+- **244 bps** (SF12)
+- **209 bps** (SF12)
+- **183 bps** (SF12)
 
 ---
 
@@ -25,10 +70,10 @@ Access from Dashboard → **SET** button.
 | Parameter | Description |
 |-----------|-------------|
 | **ECO Mode** | Turns off the screen after inactivity |
-| **ECO Timeout** | Delay before screen turns off (2–15 min) |
+| **ECO Timeout** | Delay before screen off (2–15 min) |
 | **Brightness** | Screen brightness (5–100%) |
 
-> ECO Timeout and Brightness are only adjustable when ECO Mode is enabled (toggle active).
+> ECO Timeout and Brightness are only adjustable when the toggle is active (unlocked).
 
 ---
 
@@ -49,7 +94,7 @@ GPS receiver settings.
 
 > The yellow GPS 3D icon on the dashboard indicates this mode is enabled.
 
-> **Note**: If the criterion is not met, the beacon is silently skipped (SmartBeacon continues). PDOP mode ensures accurate altitudes in mountainous terrain, but may cause transmission delays in forest/city environments where the sky is partially obscured.
+> **Note**: If the criterion is not met, the beacon is silently skipped (SmartBeacon continues). PDOP mode ensures accurate altitudes in mountainous terrain, but may cause delays in forest/city where the sky is partially obscured.
 
 ---
 
@@ -68,7 +113,7 @@ GPS receiver settings.
 
 Enables repeater mode: the tracker retransmits all received APRS packets.
 
-> Uses more power. Only enable this if you intend to operate a digi-repeater.
+> Uses more power. Only use if you are operating a digi-repeater.
 
 ---
 
@@ -89,7 +134,7 @@ Once connected, the local IP and WiFi RSSI are displayed.
 
 ## Bluetooth (BLE)
 
-Allows connecting a mobile app (e.g., APRSDroid via BLE).
+Allows connecting a mobile app (e.g. APRSDroid via BLE).
 
 | State | Description |
 |-------|-------------|
@@ -108,18 +153,15 @@ Launches a WiFi access point for advanced configuration:
 1. Enable **Web-Conf Mode**
 2. Connect to the WiFi network `LoRa-Tracker-AP` (password: `1234567890`)
 3. Open `http://192.168.4.1`
-4. Configure Callsign, LoRa frequency & speed, SmartBeacon, APRS filters, beacon comment, etc.
-5. Save, then **Reboot** the T-Deck
+4. Configure SmartBeacon, APRS filters, beacon comment, etc.
+5. Save, then **Reboot** on the T-Deck
 
----
+> **Note**: *Alternatively, web-conf mode is accessible via the tracker's IP address if WiFi is enabled.*
 
 ## Reboot
-Restarts the T-Deck.
-
-> **Note**: To prevent accidental reboots due to mishandling, I recommend physically removing the overly sensitive reset button on the left side of the T-DECK Plus by opening the device (2 screws).
-
----
+> Restarts the T-Deck
+> **Note** : To prevent accidental reboots from mishandling, I recommend removing the overly sensitive reboot button on the left side of the T-DECK Plus by opening the device (2 screws).
 
 ## About
-- Firmware version (CA2RXU) and LVGL UI version
-- SD card storage size in MB
+> Firmware version CA2RXU and LVGL UI version
+> SD card storage size in MB
