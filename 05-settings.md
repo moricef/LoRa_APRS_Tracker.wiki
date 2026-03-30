@@ -25,14 +25,14 @@ Accès depuis le Dashboard → bouton **SET**.
 
 ## Callsign
 
-Saisir votre indicatif APRS complet, avec le SSID si souhaité.
+Choississez votre indicatif APRS complet, avec le SSID si souhaité.
 
 Exemples : `F4ABC`, `F4ABC-9`, `F4ABC-7`
 
 Les SSID courants :
 - `-9` : voiture
-- `-7` : vélo
-- `-5` : piéton
+- `-8` : moto/cyclo
+- `-7` : piéton
 - `-1` à `-4` : station fixe
 
 ---
@@ -94,7 +94,7 @@ Paramètres du récepteur GPS.
 
 > L'icône GPS 3D jaune sur le dashboard indique que ce mode est activé.
 
-> **Note** : Si le critère n'est pas satisfait, le beacon est silencieusement sauté (SmartBeacon continue). Le mode PDOP garantit des altitudes précises en montagne, mais peut causer des délais en forêt/ville où le ciel est partiellement masqué.
+> **Note** : Si le critère n'est pas satisfait, la balise est silencieusement sauté (SmartBeacon continue). Le mode PDOP garantit des altitudes précises en montagne, mais peut causer des délais en forêt/ville où le ciel est partiellement masqué.
 
 ---
 
@@ -104,9 +104,8 @@ Paramètres du récepteur GPS.
 |-----------|-------------|
 | **Sound** | Active/désactive tous les sons |
 | **Volume** | Volume général (0–100%) |
-| **TX Beep** | Bip à chaque transmission |
-| **Message Beep** | Bip à la réception d'un message |
-| **Station Beep** | Bip à la détection d'une nouvelle station |
+
+> Le réglage du volume de bip est signalé par un bip plus ou moins fort
 
 ---
 
@@ -156,3 +155,13 @@ Lance un point d'accès WiFi pour la configuration avancée :
 3. Ouvrir `http://192.168.4.1`
 4. Configurer SmartBeacon, filtres APRS, commentaire de beacon, etc.
 5. Sauvegarder puis **Reboot** sur le T-Deck
+
+> **Note**: *En parallèle, le mode web-conf est accessible sur l'adresse IP du tracker si le wifi est activé*
+
+## Reboot
+> Redémarre le T-Deck
+> **Note** : Pour éviter les redémarrage intempestifs par fausses manipulations, je conseille de retirer le bouton de reboot trop sensible sur la gauche du T-DECK Plus en ouvrant l'appareil (2 vis)
+
+## About
+> Version du firmware CA2RXU et de la version LVGL UI
+> Taille du stockage de la carte SD en MB

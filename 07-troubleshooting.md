@@ -21,7 +21,7 @@
 
 ## Pas de paquets LoRa reçus
 
-1. Vérifier la fréquence dans **Settings → LoRa Frequency** (433.775 MHz pour l'Europe)
+1. Vérifier la fréquence dans **Settings → LoRa Frequency** (433.775 MHz pour l'Europe) et surtout la vitesse **Settings → LoRa Speed**
 2. S'assurer que l'antenne est bien vissée
 3. Vérifier qu'il y a des stations actives dans votre zone sur [aprs.fi](https://aprs.fi)
 
@@ -40,7 +40,7 @@
 
 - S'assurer que le WiFi est désactivé (WiFi et BLE sont mutuellement exclusifs)
 - Rebooter et réessayer
-- Si l'erreur persiste, c'est une contrainte mémoire — voir note ci-dessous
+- Si l'erreur persiste, c'est une contrainte mémoire —
 
 > Sur ESP32-S3, WiFi et BLE partagent la même DRAM interne. Il n'est pas possible de les activer simultanément.
 
@@ -59,9 +59,8 @@
 
 ## L'appareil redémarre tout seul
 
-- Pile déchargée : recharger via USB
 - Mémoire insuffisante lors d'une opération lourde : rebooter et éviter WiFi + Carte simultanément
-- Consulter les logs série (115200 baud) pour identifier la cause
+- Consulter les logs série (115200 baud) via le cable USB C ou les system.log sur la carte SD pour identifier la cause
 
 ---
 
@@ -78,3 +77,4 @@ Pour effacer toute la configuration :
 
 - Issues GitHub : [moricef/LoRa_APRS_Tracker](https://github.com/moricef/LoRa_APRS_Tracker/issues)
 - Forum APRS francophone : [f5len.org](https://www.f5len.org)
+- Telegram groupe [APRS LoRa](https://t.me/aprs_lora)
