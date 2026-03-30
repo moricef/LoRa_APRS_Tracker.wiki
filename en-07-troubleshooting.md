@@ -21,7 +21,7 @@
 
 ## No LoRa packets received
 
-1. Check the frequency in **Settings → LoRa Frequency** (433.775 MHz for Europe)
+1. Check the frequency in **Settings → LoRa Frequency** (e.g., 433.775 MHz for Europe) and more importantly the speed in **Settings → LoRa Speed**
 2. Make sure the antenna is properly attached
 3. Check that there are active stations in your area on [aprs.fi](https://aprs.fi)
 
@@ -30,7 +30,7 @@
 ## Map is grey / no tiles
 
 - SD card not inserted or not recognized
-- Tiles not in the correct location (see [SD Card](06-sd-card.md))
+- Tiles not in the correct location (see [SD Card](en-06-sd-card.md))
 - Check that the SD card is formatted as FAT32
 - Reboot after inserting the SD card
 
@@ -40,15 +40,9 @@
 
 - Make sure WiFi is disabled (WiFi and BLE are mutually exclusive)
 - Reboot and try again
-- If the error persists, it is a memory constraint — see note below
+- If the error persists, it is a memory constraint — 
 
 > On the ESP32-S3, WiFi and BLE share the same internal DRAM. They cannot be active at the same time.
-
----
-
-## BLE disconnects when I open the map
-
-This is normal. Bluetooth is automatically paused when the map is opened to free memory, and resumes automatically when the map is closed.
 
 ---
 
@@ -61,9 +55,8 @@ This is normal. Bluetooth is automatically paused when the map is opened to free
 
 ## Device reboots on its own
 
-- Low battery: charge via USB
 - Insufficient memory during a heavy operation: reboot and avoid using WiFi + Map at the same time
-- Check the serial logs (115200 baud) to identify the cause
+- Check the serial logs (115200 baud) via the USB C cable or the `system.log` file on the SD card to identify the cause
 
 ---
 
@@ -80,3 +73,4 @@ To erase all configuration:
 
 - GitHub Issues: [moricef/LoRa_APRS_Tracker](https://github.com/moricef/LoRa_APRS_Tracker/issues)
 - French APRS forum: [f5len.org](https://www.f5len.org)
+- Telegram group: [APRS LoRa](https://t.me/aprs_lora)
