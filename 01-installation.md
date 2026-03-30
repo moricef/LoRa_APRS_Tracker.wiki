@@ -5,11 +5,30 @@
 La méthode la plus simple est le **Web Flasher** — aucun outil à installer.
 
 1. Connecter le T-Deck Plus en USB
-2. Ouvrir le flasher : [https://moricef.github.io/LoRa_APRS_Tracker/](https://moricef.github.io/LoRa_APRS_Tracker/)
-3. Cliquer **Install** et sélectionner le port USB
+2. Ouvrir le flasher : 
+   - **Version Stable** : [https://moricef.github.io/LoRa_APRS_Tracker/](https://moricef.github.io/LoRa_APRS_Tracker/)
+   - **Version Développement** (dernières nouveautés) : [https://moricef.github.io/LoRa_APRS_Tracker/devel.html](https://moricef.github.io/LoRa_APRS_Tracker/devel.html)
+3. Cliquer **Install** et sélectionner le port USB. *(Astuce : si le port n'est pas détecté, maintenez le bouton BOOT enfoncé tout en branchant le câble USB)*
 4. Si c'est une nouvelle installation, cocher **Erase device** pour effacer la configuration existante
 
 > Le Web Flasher nécessite Chrome ou Edge (pas Firefox).
+
+---
+
+## Installation depuis les sources (PlatformIO)
+
+Pour les OMs qui souhaitent modifier le code ou compiler eux-mêmes, le projet utilise PlatformIO :
+
+```bash
+git clone https://github.com/moricef/LoRa_APRS_Tracker.git
+cd LoRa_APRS_Tracker
+
+# Compiler et flasher le firmware
+pio run -e ttgo_t_deck_plus_433 --target upload
+
+# Flasher le système de fichiers (SPIFFS/LittleFS)
+pio run -e ttgo_t_deck_plus_433 --target uploadfs
+```
 
 ---
 
