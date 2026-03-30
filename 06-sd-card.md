@@ -30,15 +30,33 @@ La carte SD est optionnelle mais fortement recommandée pour les cartes et la pe
 
 ## Tuiles raster (JPEG/PNG)
 
-Les tuiles raster sont des images OpenStreetMap standard (format XYZ/TMS).
+Les tuiles raster sont des images OpenStreetMap standard (format XYZ/TMS). Elles s'affichent pour les niveaux de zoom faibles (Z6 à Z8).
 
-### Téléchargement recommandé
-Utiliser **[MOBAC](https://mobac.sourceforge.io/)** (Mobile Atlas Creator) :
+### Méthode 1 : Interface graphique avec MOBAC (Mobile Atlas Creator)
+C'est la méthode la plus simple. Utilisez **[MOBAC](https://mobac.sourceforge.io/)** :
 
-1. Sélectionner la source : OpenStreetMap
-2. Sélectionner la zone géographique
-3. Niveaux de zoom : 6, 7 et 8
-4. Format de sortie : **Custom** → dossier `MapTiles/NOM_REGION/`
+1. Lancer MOBAC et sélectionner la source : **OpenStreetMap Mapnik**
+2. Sélectionner la zone géographique souhaitée sur la carte avec la souris
+3. Cocher les niveaux de zoom : **6, 7, 8** si vous envisagez l'utilisation des tuiles vectorielles et ajoutez **10, 12, 14** si vous utilsez exclusivement les tuiles raster (bitmap/image)
+4. Choisir le format de sortie : **OSMTracker tile storage**
+5. Cliquer sur **Create atlas**
+6. Copier le contenu du dossier généré vers la carte SD : `/LoRa_Tracker/MapTiles/VOTRE_REGION/`
+
+Pour les heureux utilisateurs Linux, vous pouvez vous servir du programme de copie de masse de **JGauchia masscopy** situé dans `tools/mass_copy/`
+
+### Méthode 2 : Ligne de commande avec Python (Avancée)
+Le code source du projet inclut un script prêt à l'emploi. Nécessite Python installé sur votre machine.
+
+Ouvrez un terminal dans le dossier du code source :
+```bash
+cd tools/
+# Télécharger les tuiles pour l'Île-de-France (niveaux 6, 7, 8)
+python download_tiles.py --region IDF --zoom 6,7,8
+
+# Voir la liste des régions préconfigurées (France)
+python download_tiles.py --list
+```
+*Le script créera un dossier `output_dir/` qu'il suffira de copier sur votre carte SD.*
 
 ### Nommage des fichiers
 ```
@@ -53,7 +71,6 @@ Les tuiles NAV offrent un rendu plus détaillé à haut zoom (Z9+). Elles sont c
 
 ### Génération
 Les fichiers `.nav` se génèrent depuis des données OpenStreetMap avec l'outil de conversion Tile-Generator.
-
 ```
 /LoRa_Tracker/VectMaps/FRANCE_SUD/Z9.nav
 /LoRa_Tracker/VectMaps/FRANCE_SUD/Z10.nav

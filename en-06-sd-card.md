@@ -30,15 +30,30 @@ The SD card is optional but strongly recommended for maps and data persistence.
 
 ## Raster Tiles (JPEG/PNG)
 
-Raster tiles are standard OpenStreetMap images (XYZ/TMS format).
+Raster tiles are standard OpenStreetMap images (XYZ/TMS format). They are displayed for lower zoom levels (Z6 to Z8).
 
-### Recommended Download
-Use **[MOBAC](https://mobac.sourceforge.io/)** (Mobile Atlas Creator):
+### Method 1: Graphical Interface with MOBAC (Mobile Atlas Creator)
+This is the easiest method. Use **[MOBAC](https://mobac.sourceforge.io/)**:
 
-1. Select source: OpenStreetMap
-2. Select the geographic area
-3. Zoom levels: 8, 10, 12, 14 (Z8 alone is enough to start)
-4. Output format: **Custom** → folder `MapTiles/REGION_NAME/`
+1. Launch MOBAC and select map source: **OpenStreetMap Mapnik**
+2. Select the desired geographic area on the map with your mouse
+3. Check zoom levels: **6, 7, 8** if you plan to use vector tiles, and add **10, 12, 14** if you exclusively use raster tiles (bitmap/image)
+4. Set atlas format: **OSMTracker tile storage**
+5. Click **Create atlas**
+6. Copy the generated folder contents to the SD card: `/LoRa_Tracker/MapTiles/YOUR_REGION/`
+
+For lucky Linux users, you can use the mass copy program from **JGauchia (masscopy)** located in `tools/mass_copy/`.
+
+### Method 2: Command Line with Python (Advanced)
+The project source code includes a ready-to-use script. Requires Python installed on your machine.
+
+Open a terminal in the source code folder:
+```bash
+cd tools/
+# Download tiles for a custom bounding box (min_lon, min_lat, max_lon, max_lat)
+python download_tiles.py --region MY_AREA --bbox 1.4,48.1,3.6,49.2 --zoom 6,7,8
+```
+*The script will create an `output_dir/` folder that you simply copy to your SD card.*
 
 ### File Naming
 ```
