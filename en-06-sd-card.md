@@ -64,10 +64,10 @@ python download_tiles.py --region MY_AREA --bbox 1.4,48.1,3.6,49.2 --zoom 6,7,8
 
 ## Vector Tiles (NAV)
 
-NAV tiles offer more detailed rendering at high zoom (Z9+). They are compatible with the [IceNav-v3](https://github.com/jgauchia/IceNav-v3) format.
+NAV tiles offer more detailed rendering at high zoom (Z9+). They are based on the work of JGauchia [IceNav-v3](https://github.com/jgauchia/IceNav-v3).
 
 ### Generation
-`.nav` files are generated from OpenStreetMap data using the IceNav conversion tool.
+`.nav` files are generated from OpenStreetMap data using the conversion tool [Tile-Generator](https://github.com/moricef/Tile-Generator/tree/devel_pack).
 
 ```
 /LoRa_Tracker/VectMaps/FRANCE_SOUTH/Z9.nav
@@ -77,6 +77,24 @@ NAV tiles offer more detailed rendering at high zoom (Z9+). They are compatible 
 ```
 
 > One `.nav` file per zoom level per region.
+
+---
+
+## Fonts
+
+The Fonts folder is required to display place and waterway labels on vector tiles.
+
+Download it here: [drive.proton.me](https://drive.proton.me/urls/0XNF9NTB80#YnaYhRwwFNg6) Password: F4MLV
+Just place it on the SD card in the LoRa_Tracker/ folder.
+
+---
+
+## APRS Symbols
+
+The Symbols folder is required to display APRS icons on the map.
+
+Download it here: [drive.proton.me](https://drive.proton.me/urls/4981A66GT0#gXYCCcbvrpgd) Password: F4MLV
+Just place it on the SD card in the LoRa_Tracker/ folder.
 
 ---
 

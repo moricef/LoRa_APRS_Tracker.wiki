@@ -67,10 +67,10 @@ python download_tiles.py --list
 
 ## Tuiles vectorielles (NAV)
 
-Les tuiles NAV offrent un rendu plus détaillé à haut zoom (Z9+). Elles sont compatibles avec le format [Tile-Generator](https://github.com/jgauchia/Tile-Generator).
+Les tuiles NAV offrent un rendu plus détaillé à haut zoom (Z9+). Elles sont issues du travail de JGauchia [IceNav-v3](https://github.com/jgauchia/IceNav-v3).
 
 ### Génération
-Les fichiers `.nav` se génèrent depuis des données OpenStreetMap avec l'outil de conversion Tile-Generator.
+Les fichiers `.nav` se génèrent depuis des données OpenStreetMap avec l'outil de conversion [Tile-Generator](https://github.com/moricef/Tile-Generator/tree/devel_pack).
 ```
 /LoRa_Tracker/VectMaps/FRANCE_SUD/Z9.nav
 /LoRa_Tracker/VectMaps/FRANCE_SUD/Z10.nav
@@ -79,6 +79,23 @@ Les fichiers `.nav` se génèrent depuis des données OpenStreetMap avec l'outil
 ```
 
 > Un seul fichier `.nav` par niveau de zoom et par région.
+
+---
+
+## Fonts ou Polices
+
+Le dossier Fonts est nécessire pour afficher les labels des lieux et cours d'eau sur les tuiles vectorielles.
+
+Il se télécharge ici : [drive.proton.me](https://drive.proton.me/urls/0XNF9NTB80#YnaYhRwwFNg6) Mot de passe: F4MLV
+Il suffit de le placer sur la carte SD dans le dossier LoRa_Tracker/
+
+---
+
+## Symbols APRS
+
+Le dossier Symbols est nécessire pour afficher les icônes APRS sur la carte
+Il se télécharge ici : [drive.proton.me](https://drive.proton.me/urls/4981A66GT0#gXYCCcbvrpgd) Mot de passe: F4MLV
+Il suffit de le placer sur la carte SD dans le dossier LoRa_Tracker/
 
 ---
 
