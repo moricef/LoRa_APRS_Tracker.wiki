@@ -77,8 +77,6 @@ python download_tiles.py --list
 ### Nommage des fichiers
 ```
 /LoRa_Tracker/Maps/FRANCE/8/X/Y.jpg
-
-Le niveau de zoom est un nombre seul — 8, pas Z8. Le PNG est essayé en premier, puis le JPG.
 ```
 
 ---

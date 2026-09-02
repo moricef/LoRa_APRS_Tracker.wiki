@@ -74,8 +74,6 @@ python download_tiles.py --region MY_AREA --bbox 1.4,48.1,3.6,49.2 --zoom 6,7,8
 ### File Naming
 ```
 /LoRa_Tracker/Maps/FRANCE/8/X/Y.jpg
-
-The zoom level is a plain number — 8, not Z8. PNG is tried first, then JPG.
 ```
 
 ---
