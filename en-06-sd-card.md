@@ -82,19 +82,23 @@ NAV tiles offer more detailed rendering at high zoom (Z9+). They are based on th
 
 ## Fonts
 
-The Fonts folder is required to display place and waterway labels on vector tiles.
+The `fonts` folder is required to display place and waterway labels on vector tiles.
 
-Download it here: [drive.proton.me](https://drive.proton.me/urls/0XNF9NTB80#YnaYhRwwFNg6) Password: F4MLV
-Just place it on the SD card in the LoRa_Tracker/ folder.
+Download: **[fonts.zip](https://github.com/moricef/LoRa_APRS_Tracker/releases/download/sdcard-assets/fonts.zip)**
+
+Unzip it into the `LoRa_Tracker/` folder at the root of the SD card, so you end up with `/LoRa_Tracker/fonts/`.
 
 ---
 
 ## APRS Symbols
 
-The Symbols folder is required to display APRS icons on the map.
+The `Symbols` folder is required to display APRS icons on the map.
 
-Download it here: [drive.proton.me](https://drive.proton.me/urls/4981A66GT0#gXYCCcbvrpgd) Password: F4MLV
-Just place it on the SD card in the LoRa_Tracker/ folder.
+Download: **[Symbols.zip](https://github.com/moricef/LoRa_APRS_Tracker/releases/download/sdcard-assets/Symbols.zip)**
+
+Unzip it into the `LoRa_Tracker/` folder at the root of the SD card, so you end up with `/LoRa_Tracker/Symbols/`.
+
+Symbols originate from the [aprs-symbols](https://github.com/hessu/aprs-symbols) project.
 
 ---
 

@@ -84,18 +84,23 @@ Les fichiers `.nav` se génèrent depuis des données OpenStreetMap avec l'outil
 
 ## Fonts ou Polices
 
-Le dossier Fonts est nécessire pour afficher les labels des lieux et cours d'eau sur les tuiles vectorielles.
+Le dossier `fonts` est nécessaire pour afficher les labels des lieux et cours d'eau sur les tuiles vectorielles.
 
-Il se télécharge ici : [drive.proton.me](https://drive.proton.me/urls/0XNF9NTB80#YnaYhRwwFNg6) Mot de passe: F4MLV
-Il suffit de le placer sur la carte SD dans le dossier LoRa_Tracker/
+Téléchargement : **[fonts.zip](https://github.com/moricef/LoRa_APRS_Tracker/releases/download/sdcard-assets/fonts.zip)**
+
+Décompressez-le dans le dossier `LoRa_Tracker/` à la racine de la carte SD, pour obtenir `/LoRa_Tracker/fonts/`.
 
 ---
 
 ## Symbols APRS
 
-Le dossier Symbols est nécessire pour afficher les icônes APRS sur la carte
-Il se télécharge ici : [drive.proton.me](https://drive.proton.me/urls/4981A66GT0#gXYCCcbvrpgd) Mot de passe: F4MLV
-Il suffit de le placer sur la carte SD dans le dossier LoRa_Tracker/
+Le dossier `Symbols` est nécessaire pour afficher les icônes APRS sur la carte.
+
+Téléchargement : **[Symbols.zip](https://github.com/moricef/LoRa_APRS_Tracker/releases/download/sdcard-assets/Symbols.zip)**
+
+Décompressez-le dans le dossier `LoRa_Tracker/` à la racine de la carte SD, pour obtenir `/LoRa_Tracker/Symbols/`.
+
+Les symboles proviennent du projet [aprs-symbols](https://github.com/hessu/aprs-symbols).
 
 ---
 
