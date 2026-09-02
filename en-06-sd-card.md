@@ -10,21 +10,37 @@ The SD card is optional but strongly recommended for maps and data persistence.
 
 ```
 /LoRa_Tracker/
-├── config.json          ← Device configuration
-├── stats.json           ← Station statistics
-├── MapTiles/            ← Raster tiles (JPEG/PNG)
+├── stats.json                  ← Link and per-station statistics
+├── frames.log                  ← Received frames log
+├── system.log                  ← Device log (crash/debug context)
+├── Maps/                       ← Raster tiles (JPEG/PNG)
 │   └── REGION/
-│       └── Z8/
+│       └── 8/                  ← zoom level, plain number (no "Z" prefix)
 │           └── X/
-│               └── Y.jpg
-├── VectMaps/            ← Vector tiles (NAV)
+│               └── Y.jpg       ← or Y.png
+├── VectMaps/                   ← Vector tiles (NAV)
 │   └── REGION/
 │       ├── Z9.nav
 │       ├── Z10.nav
-│       └── ...
-└── GPX/                 ← Recorded tracks
-    └── track_YYYYMMDD_HHMMSS.gpx
+│       └── Z17_0.nav           ← split packs get a _N suffix
+├── fonts/                      ← VLW fonts for vector map labels
+│   ├── OpenSans-Bold-12.vlw
+│   └── OpenSans-Bold-14.vlw
+├── Symbols/                    ← APRS icons
+│   ├── primary/
+│   └── alternate/
+├── Contacts/
+│   └── contacts.json
+├── Messages/                   ← APRS message history
+├── trace/
+│   └── trace_session.bin       ← own GPS trace
+└── gpx/                        ← recorded tracks
+    └── track_YYYY-MM-DD_HHMM.gpx
 ```
+
+> The folder names are case-sensitive on some tools: use `Maps`, `VectMaps`, `Symbols`, `Contacts`, `Messages` capitalised, and `fonts`, `trace`, `gpx` in lower case, exactly as above.
+>
+> Device configuration is **not** stored on the SD card — it lives in the ESP32 internal flash (SPIFFS) and is edited through the Web Config.
 
 ---
 
@@ -40,7 +56,7 @@ This is the easiest method. Use **[MOBAC](https://mobac.sourceforge.io/)**:
 3. Check zoom levels: **6, 7, 8** if you plan to use vector tiles, and add **10, 12, 14** if you exclusively use raster tiles (bitmap/image)
 4. Set atlas format: **OSMTracker tile storage**
 5. Click **Create atlas**
-6. Copy the generated folder contents to the SD card: `/LoRa_Tracker/MapTiles/YOUR_REGION/`
+6. Copy the generated folder contents to the SD card: `/LoRa_Tracker/Maps/YOUR_REGION/`
 
 For lucky Linux users, you can use the mass copy program from **JGauchia (masscopy)** located in `tools/mass_copy/`.
 
@@ -57,7 +73,9 @@ python download_tiles.py --region MY_AREA --bbox 1.4,48.1,3.6,49.2 --zoom 6,7,8
 
 ### File Naming
 ```
-/LoRa_Tracker/MapTiles/FRANCE/Z8/X/Y.jpg
+/LoRa_Tracker/Maps/FRANCE/8/X/Y.jpg
+
+The zoom level is a plain number — 8, not Z8. PNG is tried first, then JPG.
 ```
 
 ---

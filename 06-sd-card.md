@@ -10,21 +10,37 @@ La carte SD est optionnelle mais fortement recommandée pour les cartes et la pe
 
 ```
 /LoRa_Tracker/
-├── config.json          ← Configuration de l'appareil
-├── stats.json           ← Statistiques des stations
-├── MapTiles/            ← Tuiles raster (JPEG/PNG)
+├── stats.json                  ← Statistiques liaison et par station
+├── frames.log                  ← Journal des trames reçues
+├── system.log                  ← Journal de l'appareil (contexte crash/debug)
+├── Maps/                       ← Tuiles raster (JPEG/PNG)
 │   └── REGION/
-│       └── Z8/
+│       └── 8/                  ← niveau de zoom, nombre seul (pas de préfixe « Z »)
 │           └── X/
-│               └── Y.jpg
-├── VectMaps/            ← Tuiles vectorielles (NAV)
+│               └── Y.jpg       ← ou Y.png
+├── VectMaps/                   ← Tuiles vectorielles (NAV)
 │   └── REGION/
 │       ├── Z9.nav
 │       ├── Z10.nav
-│       └── ...
-└── GPX/                 ← Traces enregistrées
-    └── track_YYYYMMDD_HHMMSS.gpx
+│       └── Z17_0.nav           ← les packs scindés ont un suffixe _N
+├── fonts/                      ← Polices VLW pour les labels des cartes vectorielles
+│   ├── OpenSans-Bold-12.vlw
+│   └── OpenSans-Bold-14.vlw
+├── Symbols/                    ← Icônes APRS
+│   ├── primary/
+│   └── alternate/
+├── Contacts/
+│   └── contacts.json
+├── Messages/                   ← Historique des messages APRS
+├── trace/
+│   └── trace_session.bin       ← trace GPS personnelle
+└── gpx/                        ← Traces enregistrées
+    └── track_AAAA-MM-JJ_HHMM.gpx
 ```
+
+> La casse compte : `Maps`, `VectMaps`, `Symbols`, `Contacts`, `Messages` avec une majuscule, et `fonts`, `trace`, `gpx` en minuscules, exactement comme ci-dessus.
+>
+> La configuration de l'appareil n'est **pas** sur la carte SD : elle réside dans la flash interne de l'ESP32 (SPIFFS) et se modifie via la Web Config.
 
 ---
 
@@ -40,7 +56,7 @@ C'est la méthode la plus simple. Utilisez **[MOBAC](https://mobac.sourceforge.i
 3. Cocher les niveaux de zoom : **6, 7, 8** si vous envisagez l'utilisation des tuiles vectorielles et ajoutez **10, 12, 14** si vous utilsez exclusivement les tuiles raster (bitmap/image)
 4. Choisir le format de sortie : **OSMTracker tile storage**
 5. Cliquer sur **Create atlas**
-6. Copier le contenu du dossier généré vers la carte SD : `/LoRa_Tracker/MapTiles/VOTRE_REGION/`
+6. Copier le contenu du dossier généré vers la carte SD : `/LoRa_Tracker/Maps/VOTRE_REGION/`
 
 Pour les heureux utilisateurs Linux, vous pouvez vous servir du programme de copie de masse de **JGauchia masscopy** situé dans `tools/mass_copy/`
 
@@ -60,7 +76,9 @@ python download_tiles.py --list
 
 ### Nommage des fichiers
 ```
-/LoRa_Tracker/MapTiles/FRANCE/Z8/X/Y.jpg
+/LoRa_Tracker/Maps/FRANCE/8/X/Y.jpg
+
+Le niveau de zoom est un nombre seul — 8, pas Z8. Le PNG est essayé en premier, puis le JPG.
 ```
 
 ---
