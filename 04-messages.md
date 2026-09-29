@@ -68,6 +68,23 @@ Le clavier QWERTY physique du T-Deck fonctionne directement. Sur l'écran tactil
 
 ---
 
+## Accusés de réception (reply-ack)
+
+Chaque message envoyé porte un numéro de deux caractères au format APRS
+reply-ack : `{MM}` puis, si un message du correspondant a déjà été reçu,
+son numéro `AA` : `{MM}AA`. Le `AA` joint à un message vaut accusé de
+réception du dernier message reçu de ce correspondant.
+
+- Un message est considéré comme reçu dès l'arrivée d'un ACK séparé
+  (`ackMM` ou `ackMM}AA`) **ou** d'une réponse portant ce numéro en `AA`.
+  Les répétitions s'arrêtent alors.
+- Un message reçu au format `{MM}AA` est acquitté par `ackMM}AA`,
+  recopié à l'identique.
+- Les stations qui n'utilisent pas ce format restent compatibles : elles
+  acquittent `MM}AA` comme un numéro ordinaire.
+
+---
+
 ## Contacts
 
 Gérer un carnet d'adresses pour composer rapidement.

@@ -68,6 +68,23 @@ The T-Deck's physical QWERTY keyboard works directly. On the touchscreen, an on-
 
 ---
 
+## Acknowledgements (reply-ack)
+
+Every outgoing message carries a two-character number in the APRS
+reply-ack form: `{MM}` and, once a message from the correspondent has been
+received, its number `AA`: `{MM}AA`. The `AA` attached to a message
+acknowledges the last message received from that correspondent.
+
+- A message counts as received as soon as a separate ACK arrives (`ackMM`
+  or `ackMM}AA`) **or** a reply carrying its number as `AA`. Retries then
+  stop.
+- A message received as `{MM}AA` is acknowledged with the exact copy
+  `ackMM}AA`.
+- Stations that do not use this form remain compatible: they acknowledge
+  `MM}AA` like any other message number.
+
+---
+
 ## Contacts
 
 Manage an address book for quick message composition.
