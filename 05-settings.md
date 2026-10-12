@@ -70,10 +70,22 @@ Débits disponibles :
 | Paramètre | Description |
 |-----------|-------------|
 | **ECO Mode** | Éteint l'écran après inactivité |
-| **ECO Timeout** | Délai avant extinction (2–15 min) |
+| **ECO Timeout** | Délai avant extinction (2–15 s) |
 | **Brightness** | Luminosité de l'écran (5–100%) |
 
 > ECO Timeout et Brightness sont ajustables uniquement en mode débloqué (toggle actif).
+
+### Verrouillage de l'écran (T-Deck, versions à partir du 24/09/2026)
+
+Quand le mode ECO éteint l'écran, le T-Deck se **verrouille** : l'écran tactile
+et le clavier sont ignorés, pour que l'appareil ne se réveille pas et n'envoie
+rien par accident dans une poche ou un sac.
+
+Pour déverrouiller : appuyer sur **Q**, puis sur **Espace** en moins d'une seconde.
+
+L'écran reste noir tant que cette séquence n'est pas saisie ; un toucher ne le
+réveille pas. Le suivi, les balises, la réception LoRa et l'enregistrement GPX
+continuent pendant le verrouillage.
 
 ---
 

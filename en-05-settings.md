@@ -70,10 +70,21 @@ Available rates:
 | Parameter | Description |
 |-----------|-------------|
 | **ECO Mode** | Turns off the screen after inactivity |
-| **ECO Timeout** | Delay before screen off (2–15 min) |
+| **ECO Timeout** | Delay before screen off (2–15 s) |
 | **Brightness** | Screen brightness (5–100%) |
 
 > ECO Timeout and Brightness are only adjustable when the toggle is active (unlocked).
+
+### Screen lock (T-Deck, builds from 2026-09-24)
+
+When ECO Mode turns the screen off, the T-Deck also **locks**: the touchscreen
+and the keyboard are ignored, so the device cannot wake up or send anything by
+accident in a pocket or a bag.
+
+To unlock: press **Q**, then **Space** within one second.
+
+The screen stays black until this sequence is entered; a touch does not wake it.
+Tracking, beacons, LoRa reception and GPX recording keep running while locked.
 
 ---
 

@@ -10,6 +10,20 @@
 
 ---
 
+## Screen stays black after ECO Mode, touch does nothing (T-Deck)
+
+This is the screen lock, not a freeze. Since the 2026-09-24 builds, the T-Deck
+locks when ECO Mode turns the screen off.
+
+- Press **Q**, then **Space** within one second
+- If nothing happens, try again: the two keys must follow each other quickly
+- To avoid the lock altogether, turn off **Settings → Display → ECO Mode**
+
+If the sequence never unlocks the device, it is a real freeze: note the version
+shown in **Settings → About** and report it.
+
+---
+
 ## GPS cannot get a fix
 
 - Go outdoors, in an open area
