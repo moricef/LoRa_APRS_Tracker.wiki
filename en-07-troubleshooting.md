@@ -13,7 +13,8 @@
 ## Screen stays black after ECO Mode, touch does nothing (T-Deck)
 
 This is the screen lock, not a freeze. Since the 2026-09-24 builds, the T-Deck
-locks when ECO Mode turns the screen off.
+locks when ECO Mode turns the screen off. From v2.11.2, a touch or a key shows
+the reminder "Screen locked / Press Q then Space" for 3 seconds.
 
 - Press **Q**, then **Space** within one second
 - If nothing happens, try again: the two keys must follow each other quickly

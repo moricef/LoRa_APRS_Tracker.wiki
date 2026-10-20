@@ -13,7 +13,8 @@
 ## L'écran reste noir après le mode ECO, le tactile ne répond pas (T-Deck)
 
 C'est le verrouillage de l'écran, pas un blocage. Depuis les versions du
-24/09/2026, le T-Deck se verrouille quand le mode ECO éteint l'écran.
+24/09/2026, le T-Deck se verrouille quand le mode ECO éteint l'écran. Depuis la v2.11.2, un
+toucher ou une touche affiche 3 secondes le rappel « Screen locked / Press Q then Space ».
 
 - Appuyer sur **Q**, puis sur **Espace** en moins d'une seconde
 - Si rien ne se passe, recommencer : les deux touches doivent s'enchaîner vite

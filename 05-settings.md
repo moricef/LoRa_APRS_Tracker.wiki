@@ -83,8 +83,9 @@ rien par accident dans une poche ou un sac.
 
 Pour déverrouiller : appuyer sur **Q**, puis sur **Espace** en moins d'une seconde.
 
-L'écran reste noir tant que cette séquence n'est pas saisie ; un toucher ne le
-réveille pas. Le suivi, les balises, la réception LoRa et l'enregistrement GPX
+Depuis la v2.11.2, un toucher ou n'importe quelle touche rallume l'écran 3 secondes
+avec le rappel « Screen locked / Press Q then Space », puis il s'éteint de nouveau.
+Seule la séquence le déverrouille. Le suivi, les balises, la réception LoRa et l'enregistrement GPX
 continuent pendant le verrouillage.
 
 ---

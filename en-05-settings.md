@@ -83,7 +83,9 @@ accident in a pocket or a bag.
 
 To unlock: press **Q**, then **Space** within one second.
 
-The screen stays black until this sequence is entered; a touch does not wake it.
+From v2.11.2, a touch or any key lights the screen for 3 seconds with the reminder
+"Screen locked / Press Q then Space", then it turns off again. Only the sequence
+unlocks it.
 Tracking, beacons, LoRa reception and GPX recording keep running while locked.
 
 ---
