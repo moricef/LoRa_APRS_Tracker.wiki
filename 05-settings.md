@@ -9,8 +9,7 @@ Accès depuis le Dashboard → bouton **SET**.
 | Option | Description |
 |--------|-------------|
 | **Callsign** | Votre indicatif APRS |
-| **LoRa Frequency** | Fréquence d'émission/réception |
-| **LoRa Speed** | Débit de données LoRa |
+| **LoRa Profiles** | Choix du profil radio (fréquence, facteur d'étalement, taux de codage) |
 | **Display** | Luminosité, économie d'énergie |
 | **Sound** | Volume et types de bips |
 | **Repeater** | Mode répéteur APRS |
@@ -37,31 +36,21 @@ Les SSID courants :
 
 ---
 
-## LoRa Frequency
+## LoRa Profiles
 
-Sélectionner la fréquence selon votre région :
+Liste les profils radio compatibles avec la bande de fréquence de la carte. Chaque ligne indique le nom du profil, la fréquence, le facteur d'étalement, le taux de codage et le débit qui en résulte. Le profil actif est surligné en vert.
 
-| Région | Fréquence |
-|--------|-----------|
-| EU/WORLD | 433.775 MHz |
-| POLAND | 434.855 MHz |
-| UK | 439.913 MHz |
+Un appui sur un profil le sélectionne : la radio est reconfigurée aussitôt, et le choix est conservé après un redémarrage.
 
-La fréquence active est affichée en vert.
+Profils par défaut :
 
----
+| Profil | Fréquence | SF | CR |
+|--------|-----------|----|----|
+| EU/WORLD | 433,775 MHz | 12 | 4:5 |
+| Poland | 434,855 MHz | 9 | 4:7 |
+| UK | 439,9125 MHz | 12 | 4:5 |
 
-## LoRa Speed
-
-Sélectionner le débit LoRa. Un débit plus bas améliore la portée mais allonge la durée d'émission.
-
-Débits disponibles :
-- **1200 bps** (SF9)
-- **610 bps** (SF10)
-- **300 bps** (SF12)
-- **244 bps** (SF12)
-- **209 bps** (SF12)
-- **183 bps** (SF12)
+Les profils s'ajoutent, se renomment et se modifient dans le Web-Conf (page **LoRa**) : fréquence, largeur de bande, facteur d'étalement, taux de codage et puissance.
 
 ---
 

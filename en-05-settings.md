@@ -9,8 +9,7 @@ Access from Dashboard → **SET** button.
 | Option | Description |
 |--------|-------------|
 | **Callsign** | Your APRS callsign |
-| **LoRa Frequency** | Transmit/receive frequency |
-| **LoRa Speed** | LoRa data rate |
+| **LoRa Profiles** | Choice of the radio profile (frequency, spreading factor, coding rate) |
 | **Display** | Brightness, power saving |
 | **Sound** | Volume and beep types |
 | **Repeater** | APRS repeater mode |
@@ -37,31 +36,21 @@ Common SSIDs:
 
 ---
 
-## LoRa Frequency
+## LoRa Profiles
 
-Select the frequency for your region:
+Lists the radio profiles that fit this board's frequency band. Each line shows the profile name, the frequency, the spreading factor, the coding rate and the resulting data rate. The active profile is highlighted in green.
 
-| Region | Frequency |
-|--------|-----------|
-| EU/WORLD | 433.775 MHz |
-| POLAND | 434.855 MHz |
-| UK | 439.913 MHz |
+Tap a profile to switch to it: the radio is reconfigured at once, and the choice is kept after a reboot.
 
-The active frequency is displayed in green.
+Default profiles:
 
----
+| Profile | Frequency | SF | CR |
+|---------|-----------|----|----|
+| EU/WORLD | 433.775 MHz | 12 | 4:5 |
+| Poland | 434.855 MHz | 9 | 4:7 |
+| UK | 439.9125 MHz | 12 | 4:5 |
 
-## LoRa Speed
-
-Select the LoRa data rate. A lower rate improves range but increases transmission duration.
-
-Available rates:
-- **1200 bps** (SF9)
-- **610 bps** (SF10)
-- **300 bps** (SF12)
-- **244 bps** (SF12)
-- **209 bps** (SF12)
-- **183 bps** (SF12)
+Profiles are added, renamed or edited in the Web-Conf (**LoRa** page): frequency, bandwidth, spreading factor, coding rate and power.
 
 ---
 
