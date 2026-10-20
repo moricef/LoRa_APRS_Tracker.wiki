@@ -38,6 +38,8 @@ Common SSIDs:
 
 ## LoRa Profiles
 
+![LoRa Profiles](images/lora_profiles.png)
+
 Lists the radio profiles that fit this board's frequency band. Each line shows the profile name, the frequency, the spreading factor, the coding rate and the resulting data rate. The active profile is highlighted in green.
 
 Tap a profile to switch to it: the radio is reconfigured at once, and the choice is kept after a reboot.
@@ -80,6 +82,8 @@ Tracking, beacons, LoRa reception and GPX recording keep running while locked.
 ---
 
 ## GNSS
+
+![GNSS](images/gnss.png)
 
 Opened from this menu or by tapping the GNSS indicator in the dashboard status bar.
 

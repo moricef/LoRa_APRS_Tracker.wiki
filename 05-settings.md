@@ -38,6 +38,8 @@ Les SSID courants :
 
 ## LoRa Profiles
 
+![LoRa Profiles](images/lora_profiles.png)
+
 Liste les profils radio compatibles avec la bande de fréquence de la carte. Chaque ligne indique le nom du profil, la fréquence, le facteur d'étalement, le taux de codage et le débit qui en résulte. Le profil actif est surligné en vert.
 
 Un appui sur un profil le sélectionne : la radio est reconfigurée aussitôt, et le choix est conservé après un redémarrage.
@@ -80,6 +82,8 @@ continuent pendant le verrouillage.
 ---
 
 ## GNSS
+
+![GNSS](images/gnss.png)
 
 S'ouvre depuis ce menu ou par un appui sur l'indicateur GNSS de la barre de statut du dashboard.
 
