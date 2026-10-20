@@ -14,7 +14,7 @@ Accès depuis le Dashboard → bouton **SET**.
 | **Display** | Luminosité, économie d'énergie |
 | **Sound** | Volume et types de bips |
 | **Repeater** | Mode répéteur APRS |
-| **GPS** | Paramètres GPS (fix 3D strict) |
+| **GNSS** | Détails du fix en direct et fix 3D strict |
 | **WiFi** | Connexion réseau |
 | **Bluetooth** | Configuration BLE |
 | **Web-Conf Mode** | Configuration avancée via navigateur |
@@ -90,9 +90,20 @@ continuent pendant le verrouillage.
 
 ---
 
-## GPS
+## GNSS
 
-Paramètres du récepteur GPS.
+S'ouvre depuis ce menu ou par un appui sur l'indicateur GNSS de la barre de statut du dashboard.
+
+Le haut de la page affiche le fix en direct, mis à jour chaque seconde :
+
+- **Fix** et nombre de **satellites**
+- **Lat / Lon** en degrés décimaux
+- **Alt** en mètres et **Spd** en km/h
+- **HDOP** et **Loc** (locator Maidenhead à 8 caractères)
+
+Sans fix, elle affiche « No GNSS fix » et le nombre de satellites visibles.
+
+En dessous, le réglage du récepteur :
 
 | Paramètre | Description |
 |-----------|-------------|
@@ -105,7 +116,6 @@ Paramètres du récepteur GPS.
 | **Normal (OFF)** | HDOP ≤ 5.0 | Précision horizontale seulement |
 | **Strict 3D (ON)** | PDOP ≤ 5.0 | Précision 3D combinée (horizontal + vertical) |
 
-> L'icône GPS 3D jaune sur le dashboard indique que ce mode est activé.
 
 > **Note** : Si le critère n'est pas satisfait, la balise est silencieusement sauté (SmartBeacon continue). Le mode PDOP garantit des altitudes précises en montagne, mais peut causer des délais en forêt/ville où le ciel est partiellement masqué.
 

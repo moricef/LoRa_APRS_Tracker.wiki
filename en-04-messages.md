@@ -2,7 +2,7 @@
 
 Access from Dashboard → **MSG** button.
 
-![Messaging](../../tdeck_messaging.jpg)
+![Messaging](images/conversations.png)
 
 ---
 
@@ -102,6 +102,8 @@ Contacts are saved on the SD card and persist across reboots.
 ---
 
 ## Frames (Raw Frames)
+
+![Frames](images/frames.png)
 
 Displays the last 20 received APRS frames.
 

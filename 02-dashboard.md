@@ -2,7 +2,7 @@
 
 L'écran principal s'affiche au démarrage et montre toutes les informations en temps réel.
 
-![Dashboard](../../tdeck_dashboard.jpg)
+![Dashboard](images/dashboard.png)
 
 ---
 
@@ -10,34 +10,31 @@ L'écran principal s'affiche au démarrage et montre toutes les informations en 
 
 | Élément | Description |
 |---------|-------------|
-| **Callsign** | Votre indicatif APRS |
-| **Symbole APRS** | Icône représentant votre station |
+| **GNSS** | Nombre de satellites, en gris sans fix et en vert avec un fix. **Un appui ouvre la page GNSS** (position, altitude, vitesse, HDOP, locator). |
+| **Symbole APRS** | Icône du profil de balise actif |
 | **Date/Heure** | Format JJ/MM HH:MM (heure GPS) |
-| **GPS 3D** | Icône jaune quand le mode fix 3D strict est activé dans les paramètres (les balises nécessitent alors PDOP ≤5.0 au lieu de HDOP) |
 | **WiFi** | Icône verte quand connecté |
 | **Bluetooth** | Icône verte quand un client BLE est connecté |
-| **Batterie** | Pourcentage + couleur (vert >50%, orange 20–50%, rouge <20%) |
+| **Batterie** | Icône et pourcentage, colorés selon le niveau (vert >50%, orange 20–50%, rouge <20%) |
 
 ---
 
 ## Zone centrale
 
-### GPS
-- **Satellites** — Nombre de satellites + indicateur de qualité HDOP :
-  - `+` HDOP ≤ 2.0 (excellent)
-  - `-` HDOP 2–5 (bon)
-  - `X` HDOP > 5 (médiocre)
-- **Locator** — Carré Maidenhead 8 caractères (ex: `JN03AA12`)
-- **Position** — Latitude / Longitude en degrés décimaux
-- **Altitude** — en mètres
-- **Vitesse** — en km/h
-
 ### LoRa
-- **Fréquence** — En MHz (ex: `433.775`)
-- **Vitesse** — En bps
+Le profil LoRa actif : nom, fréquence, largeur de bande, facteur d'étalement et taux de codage (ex : `EU/WORLD`, `433.7750 MHz BW125 SF12 CR4/5`).
 
 ### Dernières stations reçues
-Les 4 stations les plus récemment reçues avec leur RSSI (dBm) et SNR (dB).
+Les réceptions les plus récentes (jusqu'à 15, faire défiler pour les voir toutes) :
+
+| Colonne | Description |
+|---------|-------------|
+| **SOURCE** | Station qui a émis le paquet |
+| **RSSI** | Niveau du signal en dBm |
+| **SNR** | Rapport signal/bruit en dB |
+| **RF-TX** | Station réellement entendue sur l'air : la source elle-même, ou le digipeater qui l'a relayée |
+
+Les lignes vertes ont été reçues en direct, les lignes orange via un digipeater (mêmes couleurs que l'écran Frames).
 
 ---
 
@@ -46,7 +43,8 @@ Les 4 stations les plus récemment reçues avec leur RSSI (dBm) et SNR (dB).
 | Bouton | Couleur | Action |
 |--------|---------|--------|
 | **BCN** | Rouge | Envoyer une balise APRS immédiatement (si qualité GPS suffisante : ≥6 satellites et HDOP ≤5.0) |
-| **MSG** | Bleu | Ouvrir la messagerie |
+| **MSG** | Bleu | Ouvrir la messagerie (une pastille rouge signale les messages non lus) |
+| **FRM** | Gris | Ouvrir les trames reçues et les statistiques de liaison |
 | **MAP** | Vert | Ouvrir la carte |
 | **SET** | Violet | Ouvrir les paramètres |
 

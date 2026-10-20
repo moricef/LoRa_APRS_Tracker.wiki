@@ -14,7 +14,7 @@ Access from Dashboard → **SET** button.
 | **Display** | Brightness, power saving |
 | **Sound** | Volume and beep types |
 | **Repeater** | APRS repeater mode |
-| **GPS** | GPS settings (strict 3D fix) |
+| **GNSS** | Live fix details and strict 3D fix |
 | **WiFi** | Network connection |
 | **Bluetooth** | BLE configuration |
 | **Web-Conf Mode** | Advanced configuration via browser |
@@ -90,9 +90,20 @@ Tracking, beacons, LoRa reception and GPX recording keep running while locked.
 
 ---
 
-## GPS
+## GNSS
 
-GPS receiver settings.
+Opened from this menu or by tapping the GNSS indicator in the dashboard status bar.
+
+The top of the page shows the live fix, updated every second:
+
+- **Fix** and number of **satellites**
+- **Lat / Lon** in decimal degrees
+- **Alt** in metres and **Spd** in km/h
+- **HDOP** and **Loc** (8-character Maidenhead locator)
+
+Without a fix, it shows "No GNSS fix" and the number of satellites in view.
+
+Below, the receiver setting:
 
 | Parameter | Description |
 |-----------|-------------|
@@ -105,7 +116,6 @@ GPS receiver settings.
 | **Normal (OFF)** | HDOP ≤ 5.0 | Horizontal accuracy only |
 | **Strict 3D (ON)** | PDOP ≤ 5.0 | Combined 3D accuracy (horizontal + vertical) |
 
-> The yellow GPS 3D icon on the dashboard indicates this mode is enabled.
 
 > **Note**: If the criterion is not met, the beacon is silently skipped (SmartBeacon continues). PDOP mode ensures accurate altitudes in mountainous terrain, but may cause delays in forest/city where the sky is partially obscured.
 

@@ -2,7 +2,7 @@
 
 Accès depuis le Dashboard → bouton **MAP**.
 
-![Carte vectorielle](../tdeck_vector_map.jpg)
+![Carte vectorielle](images/map.png)
 
 ---
 

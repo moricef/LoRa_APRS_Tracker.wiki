@@ -2,7 +2,7 @@
 
 Accès depuis le Dashboard → bouton **MSG**.
 
-![Messagerie](../tdeck_messaging.jpg)
+![Messagerie](images/conversations.png)
 
 ---
 
@@ -102,6 +102,8 @@ Les contacts sont sauvegardés sur la carte SD et persistent entre les redémarr
 ---
 
 ## Frames (trames brutes)
+
+![Frames](images/frames.png)
 
 Affiche les 20 dernières trames APRS reçues.
 
