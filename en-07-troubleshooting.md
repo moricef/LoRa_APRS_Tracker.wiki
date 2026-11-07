@@ -44,6 +44,8 @@ shown in **Settings → About** and report it.
 
 ## Map is grey / no tiles
 
+From v2.11.3, when no offline map is found, the map shows "No offline map on the SD card" with the two expected locations: `/LoRa_Tracker/VectMaps/REGION/` for vector maps and `/LoRa_Tracker/Maps/REGION/z/x/y.png` for raster tiles.
+
 - SD card not inserted or not recognized
 - Tiles not in the correct location (see [SD Card](en-06-sd-card.md))
 - Check that the SD card is formatted as FAT32

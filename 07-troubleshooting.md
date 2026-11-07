@@ -44,6 +44,8 @@ la version affichée dans **Settings → About** et la signaler.
 
 ## La carte est grise / sans tuiles
 
+Depuis la v2.11.3, quand aucune carte hors ligne n'est trouvée, la carte affiche « No offline map on the SD card » avec les deux emplacements attendus : `/LoRa_Tracker/VectMaps/REGION/` pour les cartes vectorielles et `/LoRa_Tracker/Maps/REGION/z/x/y.png` pour les tuiles raster.
+
 - La carte SD n'est pas insérée ou non reconnue
 - Les tuiles ne sont pas au bon emplacement (voir [SD Card](06-sd-card.md))
 - Vérifier que la carte SD est formatée en FAT32
